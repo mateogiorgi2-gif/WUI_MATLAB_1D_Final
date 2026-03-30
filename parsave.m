@@ -1,0 +1,13 @@
+function parsave(fname,delX,delT,EMBER_ACCUMULATION,TIME_OF_ARRIVAL,...
+                 TIME_OF_ARRIVAL_FIREBRANDS, LIST_TAGGED, PARTICLE)
+% This function is for saving important but small variables, while
+% compatible with matlab MPI options
+  delX=delX;
+  delT=delT;
+  EMBER_ACCUMULATION=EMBER_ACCUMULATION;
+  TIME_OF_ARRIVAL=TIME_OF_ARRIVAL;
+  TIME_OF_ARRIVAL_FIREBRANDS=TIME_OF_ARRIVAL_FIREBRANDS;
+  LIST_TAGGED=LIST_TAGGED;
+  PARTICLE=PARTICLE;
+  save(fname,'delX','delT','EMBER_ACCUMULATION','TIME_OF_ARRIVAL','TIME_OF_ARRIVAL_FIREBRANDS','LIST_TAGGED','PARTICLE')
+end
